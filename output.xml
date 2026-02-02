@@ -1,0 +1,1282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.10.11 on win32)" generated="2026-02-02T15:12:42.370486" rpa="false" schemaversion="5">
+<suite id="s1" name="Automate Visa Task" source="C:\Users\Ganesh.Telore\PycharmProjects\DataDriverVisaModule\TestCases\automate_visa_task.robot">
+<test id="s1-t1" name="Execute Visa Test Via DataDriver" line="20">
+<kw name="Launch The Browser" owner="commons" type="SETUP">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:12:43.434817" level="INFO">${url} = https://www.makemytrip.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T15:12:43.434817" elapsed="0.000000"/>
+</kw>
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:12:43.434817" level="INFO">${browser} = Chrome</msg>
+<var>${browser}</var>
+<arg>BROWSER</arg>
+<status status="PASS" start="2026-02-02T15:12:43.434817" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:43.434817" level="INFO">Opening browser 'Chrome' to base url 'https://www.makemytrip.com/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-02T15:12:43.434817" elapsed="4.592734"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-02T15:12:48.027551" elapsed="0.060069"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:43.434817" elapsed="4.652803"/>
+</kw>
+<kw name="The Runner">
+<kw name="Close Login Pop Up Menu" owner="commons">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:48.087620" elapsed="0.506191"/>
+</kw>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:12:48.087620" elapsed="0.506191"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:48.595064" level="INFO">Clicking element 'xpath://span[@data-cy="closeModal"]'.</msg>
+<arg>${login_popup_close}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:48.595064" elapsed="0.428514"/>
+</kw>
+<arg>Click Element</arg>
+<arg>${login_popup_close}</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:12:48.595064" elapsed="0.428514"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:49.023578" elapsed="0.025928"/>
+</kw>
+<arg>Wait Until Element Is Not Visible</arg>
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:12:49.023578" elapsed="0.025928"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:48.087620" elapsed="0.961886"/>
+</kw>
+<kw name="Click Visa Menu" owner="commons">
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:49.055129" elapsed="0.018200"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${visa_nav_locator}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:49.073329" elapsed="0.040742"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:49.119182" level="INFO">Clicking element 'xpath://li[@class="menu_Visa"]//child::span//child::a'.</msg>
+<arg>${visa_nav_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:49.114071" elapsed="3.371361"/>
+</kw>
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:12:52.485432" level="INFO">${redirected_url} = https://visa.makemytrip.com/</msg>
+<var>${redirected_url}</var>
+<arg>REDIRECTED_URL</arg>
+<status status="PASS" start="2026-02-02T15:12:52.485432" elapsed="0.000000"/>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:52.496146" level="INFO">Current location contains 'https://visa.makemytrip.com/'.</msg>
+<arg>${redirected_url}</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.485432" elapsed="0.010714"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:49.049506" elapsed="3.446640"/>
+</kw>
+<kw name="Inputting Country Details" owner="commons">
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:12:52.593610" level="INFO">${country_td} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${country_td}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:12:52.496146" elapsed="0.097464"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:12:52.595940" level="INFO">${my_dict} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${my_dict}</var>
+<arg>${country_td}</arg>
+<status status="PASS" start="2026-02-02T15:12:52.593610" elapsed="0.002330"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:52.595940" level="INFO">${country} = United Arab Emirates</msg>
+<var>${country}</var>
+<arg>${my_dict.Country}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.595940" elapsed="0.000000"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-02T15:12:52.595940" level="INFO">Executing Test ID: 1</msg>
+<arg>Executing Test ID: ${TC_ID}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.595940" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${popup_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.595940" elapsed="0.034133"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:52.630073" level="INFO">Clicking element 'xpath://div[@data-cy="outsideModal"]'.</msg>
+<arg>${popup_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.630073" elapsed="0.180780"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${country_label_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.810853" elapsed="0.033893"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:52.845713" level="INFO">Clicking element 'xpath://input[@type="text" and @placeholder="Where are you going?"]'.</msg>
+<arg>${country_label_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:52.845114" elapsed="0.193110"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${country_option_container}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.038224" elapsed="0.045116"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:53.085409" level="INFO">Typing text 'United Arab Emirates' into text field 'xpath://div[@class="sections-citypicker-container"]//child::input[@placeholder="Search Country"]'.</msg>
+<arg>${country_input_locator}</arg>
+<arg>${my_dict.Country}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.085409" elapsed="0.214692"/>
+</kw>
+<kw name="Country Name Checker And Status Return" owner="commons">
+<kw name="Run Keyword And Return Status" owner="BuiltIn">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.302109" elapsed="0.000000"/>
+</kw>
+<msg time="2026-02-02T15:12:53.302109" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>Should Be Equal</arg>
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Runs the specified keyword and returns the status as a Boolean value.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.302109" elapsed="0.000000"/>
+</kw>
+<return>
+<value>${status}</value>
+<status status="PASS" start="2026-02-02T15:12:53.302109" elapsed="0.002698"/>
+</return>
+<msg time="2026-02-02T15:12:53.304807" level="INFO">${status} = True</msg>
+<var>${status}</var>
+<arg>${my_dict.Country}</arg>
+<arg>${country}</arg>
+<status status="PASS" start="2026-02-02T15:12:53.300101" elapsed="0.005687"/>
+</kw>
+<if>
+<branch type="IF" condition="${status}">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Match Found for Inputted Country.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.305788" elapsed="0.000000"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:53.305788" level="INFO">${country_option_selector_locator} = xpath://div[@class="makeFlex"]//child::p[text()="United Arab Emirates"]</msg>
+<var>${country_option_selector_locator}</var>
+<arg>${country_option_selector_locator}</arg>
+<arg>COUNTRY</arg>
+<arg>${my_dict.Country}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.305788" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${country_option_selector_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.305788" elapsed="0.507070"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:53.828050" level="INFO">Clicking element 'xpath://div[@class="makeFlex"]//child::p[text()="United Arab Emirates"]'.</msg>
+<arg>${country_option_selector_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:53.812858" elapsed="0.165650"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:53.305788" elapsed="0.672720"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>No Match Found for Inputted Country.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:53.979551" elapsed="0.000435"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:53.978508" elapsed="0.001478"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:53.305788" elapsed="0.674198"/>
+</if>
+<arg>${TC_ID}</arg>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<status status="PASS" start="2026-02-02T15:12:52.496146" elapsed="1.483840"/>
+</kw>
+<kw name="Departure And Return Date Selection" owner="commons">
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:12:54.062283" level="INFO">${date_td} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${date_td}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:12:53.982213" elapsed="0.080070"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:12:54.062283" level="INFO">${my_dict} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${my_dict}</var>
+<arg>${date_td}</arg>
+<status status="PASS" start="2026-02-02T15:12:54.062283" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${departure_selector_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.062283" elapsed="0.049917"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:54.112200" level="INFO">Clicking element 'xpath:(//div[@id="departureDate"]//child::p[@class="empty-date-text"])[1]'.</msg>
+<arg>${departure_selector_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.112200" elapsed="0.132172"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${landing_search_calender_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.244372" elapsed="0.034099"/>
+</kw>
+<kw name="Display Date Formatter" owner="utils">
+<msg time="2026-02-02T15:12:54.293554" level="INFO">DT1: 2026-04-03 00:00:00
+DT2: 2026-05-25 00:00:00
+DT2 &lt; DT1 ? False</msg>
+<msg time="2026-02-02T15:12:54.294621" level="INFO">${date} = {'status': 'OK', 'start_display': 'Fri Apr 03 2026', 'end_display': 'Mon May 25 2026', 'start_datefound': False, 'end_datefound': False, 'start_year': 2026, 'start_month': 4, 'start_day': 3, 'end_year...</msg>
+<var>${date}</var>
+<arg>${my_dict.Departure_Date}</arg>
+<arg>${my_dict.Return_Date}</arg>
+<status status="PASS" start="2026-02-02T15:12:54.278943" elapsed="0.015678"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${date}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.295126" elapsed="0.000000"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:54.295126" level="INFO">${departure_date_locator} = xpath://div[@class="DayPicker-Body"]//child::div[@aria-disabled="false" and @aria-label="Fri Apr 03 2026"]</msg>
+<var>${departure_date_locator}</var>
+<arg>${departure_date_locator_tpl}</arg>
+<arg>DATE_HERE</arg>
+<arg>${date}[start_display]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.295126" elapsed="0.000000"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:54.299325" level="INFO">${return_date_locator} = xpath://div[@class="DayPicker-Body"]//child::div[@aria-disabled="false" and @aria-label="Mon May 25 2026"]</msg>
+<var>${return_date_locator}</var>
+<arg>${return_date_locator_tpl}</arg>
+<arg>DATE_HERE</arg>
+<arg>${date}[end_display]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.299325" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Departure Locator=&gt;${departure_date_locator}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.299325" elapsed="0.004443"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Return Locator=&gt;${return_date_locator}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.303768" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.307830" level="INFO">${flag} = 0</msg>
+<var>${flag}</var>
+<arg>0</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.303768" elapsed="0.004062"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.307830" level="INFO">${is_departure_set} = False</msg>
+<var>${is_departure_set}</var>
+<arg>${False}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.307830" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.311360" level="INFO">${is_return_set} = False</msg>
+<var>${is_return_set}</var>
+<arg>${False}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.307830" elapsed="0.003530"/>
+</kw>
+<for flavor="IN RANGE">
+<iter>
+<kw name="Display Date Formatter" owner="utils">
+<msg time="2026-02-02T15:12:54.312906" level="INFO">DT1: 2026-04-03 00:00:00
+DT2: 2026-05-25 00:00:00
+DT2 &lt; DT1 ? False</msg>
+<msg time="2026-02-02T15:12:54.312906" level="INFO">${date} = {'status': 'OK', 'start_display': 'Fri Apr 03 2026', 'end_display': 'Mon May 25 2026', 'start_datefound': False, 'end_datefound': False, 'start_year': 2026, 'start_month': 4, 'start_day': 3, 'end_year...</msg>
+<var>${date}</var>
+<arg>${my_dict.Departure_Date}</arg>
+<arg>${my_dict.Return_Date}</arg>
+<arg>${flag}</arg>
+<status status="PASS" start="2026-02-02T15:12:54.312906" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Before Next =&gt; ${date}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.312906" elapsed="0.000000"/>
+</kw>
+<if>
+<branch type="IF" condition="${date}[start_datefound] and not ${is_departure_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${landing_search_calender_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328309" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${departure_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${departure_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${is_departure_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:54.312906" elapsed="0.015928"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.312906" elapsed="0.015928"/>
+</if>
+<if>
+<branch type="IF" condition="${date}[end_datefound] and not ${is_return_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${return_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${return_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${is_return_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath://div[@class="desc"]//child::h1</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Test Case Failed =&gt; Date not found.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.328834" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:54.328834" level="INFO">Clicking element 'xpath://span[@role="button" and @aria-label="Next Month"]'.</msg>
+<arg>${next_button_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.328834" elapsed="0.155510"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.487133" level="INFO">${flag} = 1</msg>
+<var>${flag}</var>
+<arg>${flag} + 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.484344" elapsed="0.002789"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:54.328834" elapsed="0.158299"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.328834" elapsed="0.158299"/>
+</if>
+<var name="${i}">1</var>
+<status status="PASS" start="2026-02-02T15:12:54.312906" elapsed="0.174227"/>
+</iter>
+<iter>
+<kw name="Display Date Formatter" owner="utils">
+<msg time="2026-02-02T15:12:54.494533" level="INFO">DT1: 2026-04-03 00:00:00
+DT2: 2026-05-25 00:00:00
+DT2 &lt; DT1 ? False</msg>
+<msg time="2026-02-02T15:12:54.495179" level="INFO">${date} = {'status': 'OK', 'start_display': 'Fri Apr 03 2026', 'end_display': 'Mon May 25 2026', 'start_datefound': True, 'end_datefound': False, 'start_year': 2026, 'start_month': 4, 'start_day': 3, 'end_year'...</msg>
+<var>${date}</var>
+<arg>${my_dict.Departure_Date}</arg>
+<arg>${my_dict.Return_Date}</arg>
+<arg>${flag}</arg>
+<status status="PASS" start="2026-02-02T15:12:54.489156" elapsed="0.006023"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Before Next =&gt; ${date}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.495583" elapsed="0.000000"/>
+</kw>
+<if>
+<branch type="IF" condition="${date}[start_datefound] and not ${is_departure_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${landing_search_calender_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.495583" elapsed="0.027593"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${departure_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.523176" elapsed="0.021705"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:54.544881" level="INFO">Clicking element 'xpath://div[@class="DayPicker-Body"]//child::div[@aria-disabled="false" and @aria-label="Fri Apr 03 2026"]'.</msg>
+<arg>${departure_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.544881" elapsed="0.137381"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.682262" level="INFO">${is_departure_set} = True</msg>
+<var>${is_departure_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:54.495583" elapsed="0.186679"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.495583" elapsed="0.186679"/>
+</if>
+<if>
+<branch type="IF" condition="${date}[end_datefound] and not ${is_return_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${return_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${return_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${is_return_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>xpath://div[@class="desc"]//child::h1</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Test Case Failed =&gt; Date not found.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.682262" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:54.682262" level="INFO">Clicking element 'xpath://span[@role="button" and @aria-label="Next Month"]'.</msg>
+<arg>${next_button_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.682262" elapsed="0.138261"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-02T15:12:54.820523" level="INFO">${flag} = 2</msg>
+<var>${flag}</var>
+<arg>${flag} + 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.820523" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:54.682262" elapsed="0.138261"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.682262" elapsed="0.138261"/>
+</if>
+<var name="${i}">2</var>
+<status status="PASS" start="2026-02-02T15:12:54.489156" elapsed="0.331367"/>
+</iter>
+<iter>
+<kw name="Display Date Formatter" owner="utils">
+<msg time="2026-02-02T15:12:54.828558" level="INFO">DT1: 2026-04-03 00:00:00
+DT2: 2026-05-25 00:00:00
+DT2 &lt; DT1 ? False</msg>
+<msg time="2026-02-02T15:12:54.828558" level="INFO">${date} = {'status': 'OK', 'start_display': 'Fri Apr 03 2026', 'end_display': 'Mon May 25 2026', 'start_datefound': True, 'end_datefound': True, 'start_year': 2026, 'start_month': 4, 'start_day': 3, 'end_year':...</msg>
+<var>${date}</var>
+<arg>${my_dict.Departure_Date}</arg>
+<arg>${my_dict.Return_Date}</arg>
+<arg>${flag}</arg>
+<status status="PASS" start="2026-02-02T15:12:54.820523" elapsed="0.008035"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Before Next =&gt; ${date}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</kw>
+<if>
+<branch type="IF" condition="${date}[start_datefound] and not ${is_departure_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${landing_search_calender_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${departure_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${departure_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<var>${is_departure_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.828558" elapsed="0.000000"/>
+</if>
+<if>
+<branch type="IF" condition="${date}[end_datefound] and not ${is_return_set}">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${return_date_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.836191" elapsed="0.031852"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:54.868043" level="INFO">Clicking element 'xpath://div[@class="DayPicker-Body"]//child::div[@aria-disabled="false" and @aria-label="Mon May 25 2026"]'.</msg>
+<arg>${return_date_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:54.868043" elapsed="0.138422"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:12:55.006465" level="INFO">${is_return_set} = True</msg>
+<var>${is_return_set}</var>
+<arg>${True}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.006465" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.006465" level="INFO">Clicking element 'xpath://div[@class="desc"]//child::h1'.</msg>
+<arg>xpath://div[@class="desc"]//child::h1</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.006465" elapsed="0.140335"/>
+</kw>
+<kw name="Exit For Loop" owner="BuiltIn">
+<msg time="2026-02-02T15:12:55.146800" level="INFO">Exiting for loop altogether.</msg>
+<doc>Stops executing the enclosing FOR loop.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.146800" elapsed="0.000000"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:54.836191" elapsed="0.310609"/>
+</branch>
+<branch type="ELSE">
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Test Case Failed =&gt; Date not found.</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:55.146800" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${next_button_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:55.146800" elapsed="0.000000"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<var>${flag}</var>
+<arg>${flag} + 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="NOT RUN" start="2026-02-02T15:12:55.146800" elapsed="0.000000"/>
+</kw>
+<status status="NOT RUN" start="2026-02-02T15:12:55.146800" elapsed="0.000000"/>
+</branch>
+<status status="PASS" start="2026-02-02T15:12:54.836191" elapsed="0.310609"/>
+</if>
+<var name="${i}">3</var>
+<status status="PASS" start="2026-02-02T15:12:54.820523" elapsed="0.326277"/>
+</iter>
+<var>${i}</var>
+<value>1</value>
+<value>13</value>
+<status status="PASS" start="2026-02-02T15:12:54.311360" elapsed="0.835440"/>
+</for>
+<arg>${TC_ID}</arg>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${start}</arg>
+<arg>${end}</arg>
+<status status="PASS" start="2026-02-02T15:12:53.980750" elapsed="1.166050"/>
+</kw>
+<kw name="Click Search Button" owner="commons">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${search_button_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.146800" elapsed="0.041292"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.188092" level="INFO">Clicking button 'xpath://button[@data-cy="submit" and text()="Search"]'.</msg>
+<arg>${search_button_locator}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.188092" elapsed="0.232825"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:55.146800" elapsed="0.275522"/>
+</kw>
+<kw name="Verify Updated Data" owner="commons">
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:12:55.520661" level="INFO">${test_data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${test_data}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.422322" elapsed="0.098339"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:12:55.527449" level="INFO">${data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${data}</var>
+<arg>${test_data}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.520661" elapsed="0.006788"/>
+</kw>
+<kw name="Display Date Formatter" owner="utils">
+<msg time="2026-02-02T15:12:55.530132" level="INFO">DT1: 2026-04-03 00:00:00
+DT2: 2026-05-25 00:00:00
+DT2 &lt; DT1 ? False</msg>
+<msg time="2026-02-02T15:12:55.530132" level="INFO">${date} = {'status': 'OK', 'start_display': 'Fri Apr 03 2026', 'end_display': 'Mon May 25 2026', 'start_datefound': False, 'end_datefound': False, 'start_year': 2026, 'start_month': 4, 'start_day': 3, 'end_year...</msg>
+<var>${date}</var>
+<arg>${data.Departure_Date}</arg>
+<arg>${data.Return_Date}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.527449" elapsed="0.002683"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:55.530132" level="INFO">${country_verifier_locator} = xpath://input[@id="city" and @value="United Arab Emirates"]</msg>
+<var>${country_verifier_locator}</var>
+<arg>${country_verifier_locator}</arg>
+<arg>COUNTRY_HERE</arg>
+<arg>${data.Country}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.530132" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${country_verifier_locator}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.530132" elapsed="0.263725"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.824228" level="INFO">${country_verifier_data} = United Arab Emirates</msg>
+<var>${country_verifier_data}</var>
+<arg>${country_verifier_locator}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.793857" elapsed="0.030371"/>
+</kw>
+<kw name="Strip String" owner="String">
+<msg time="2026-02-02T15:12:55.824228" level="INFO">${country_verifier_data} = United Arab Emirates</msg>
+<var>${country_verifier_data}</var>
+<arg>${country_verifier_data}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.000000"/>
+</kw>
+<kw name="Strip String" owner="String">
+<msg time="2026-02-02T15:12:55.824228" level="INFO">${expected} = United Arab Emirates</msg>
+<var>${expected}</var>
+<arg>${data.Country}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>UI='${country_verifier_data}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>EXP='${expected}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.000000"/>
+</kw>
+<kw name="Evaluate The Data Similarity With Existing" owner="commons">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.012891"/>
+</kw>
+<arg>${country_verifier_data}</arg>
+<arg>${expected}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.824228" elapsed="0.012891"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:55.837119" level="INFO">${departure_verifier_locator} = xpath://input[@id="depart" and @readonly and @value="Fri, 3 Apr 2026"]</msg>
+<var>${departure_verifier_locator}</var>
+<arg>${departure_verifier_locator}</arg>
+<arg>DATE_HERE</arg>
+<arg>${date}[dept_date_verified]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.837119" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Verifier Data=&gt; ${departure_verifier_locator}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.840283" elapsed="0.000000"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:12:55.843637" level="INFO">${return_verifier_locator} = xpath://input[@id="return" and @readonly and @value="Mon, 25 May 2026"]</msg>
+<var>${return_verifier_locator}</var>
+<arg>${return_verifier_locator}</arg>
+<arg>DATE_HERE</arg>
+<arg>${date}[return_date_verified]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.840283" elapsed="0.003354"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Verifier Data=&gt; ${departure_verifier_locator}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.843637" elapsed="0.000000"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.872033" level="INFO">${departure_dateday_data} = Fri, 3 Apr 2026</msg>
+<var>${departure_dateday_data}</var>
+<arg>${departure_verifier_locator}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.843637" elapsed="0.028396"/>
+</kw>
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.919570" level="INFO">${return_dateday_data} = Mon, 25 May 2026</msg>
+<var>${return_dateday_data}</var>
+<arg>${return_verifier_locator}</arg>
+<arg>value</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.872033" elapsed="0.047537"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${departure_dateday_data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.919570" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${return_dateday_data}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.919570" elapsed="0.000000"/>
+</kw>
+<kw name="Evaluate The Data Similarity With Existing" owner="commons">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.919570" elapsed="0.000000"/>
+</kw>
+<arg>${departure_dateday_data}</arg>
+<arg>${date}[dept_date_verified]</arg>
+<status status="PASS" start="2026-02-02T15:12:55.919570" elapsed="0.016017"/>
+</kw>
+<kw name="Evaluate The Data Similarity With Existing" owner="commons">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.936533" elapsed="0.000000"/>
+</kw>
+<arg>${return_dateday_data}</arg>
+<arg>${date}[return_date_verified]</arg>
+<status status="PASS" start="2026-02-02T15:12:55.936533" elapsed="0.000000"/>
+</kw>
+<arg>${TC_ID}</arg>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.422322" elapsed="0.514211"/>
+</kw>
+<kw name="Click The Button" owner="commons">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${button_path}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.936533" elapsed="0.030464"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:55.966997" level="INFO">Clicking button 'xpath://div[@class="buttonAlign"]//child::button[text()="GET STARTED"]'.</msg>
+<arg>${button_path}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:55.966997" elapsed="0.204055"/>
+</kw>
+<arg>${get_started_locator}</arg>
+<status status="PASS" start="2026-02-02T15:12:55.936533" elapsed="0.234519"/>
+</kw>
+<kw name="Add Traveller Data" owner="commons">
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>0.5s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-02-02T15:12:56.171052" elapsed="0.003439"/>
+</kw>
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:12:56.327600" level="INFO">${traveller_data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${traveller_data}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:12:56.174491" elapsed="0.153109"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:12:56.327600" level="INFO">${data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${data}</var>
+<arg>${traveller_data}</arg>
+<status status="PASS" start="2026-02-02T15:12:56.327600" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${traveller_list_section}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:56.327600" elapsed="1.067699"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:57.396473" level="INFO">Clicking element 'xpath://div[@class="travellerListSection "]'.</msg>
+<arg>${traveller_list_section}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:57.395299" elapsed="1.163629"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${rightside_container_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:12:58.559761" elapsed="1.057558"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:12:59.620163" level="INFO">Typing text 'Ganesh Bhaskar' into text field 'xpath://label[text()="FIRST &amp; MIDDLE NAME"]//preceding::input'.</msg>
+<arg>${firstmiddle_name_locator}</arg>
+<arg>${data.FMName}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:12:59.618141" elapsed="1.769385"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:01.389536" level="INFO">Typing text 'Telore' into text field 'xpath://label[text()="LAST NAME"]//preceding-sibling::input'.</msg>
+<arg>${last_name_locator}</arg>
+<arg>${data.LName}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:01.387526" elapsed="1.725672"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:03.113198" level="INFO">Clicking element 'xpath://span[text()="Select"]'.</msg>
+<arg>${gender_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:03.113198" elapsed="1.132033"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:13:04.245231" level="INFO">${gender_data_locator} = xpath://ul[@class="dropdownMenu"]//child::li[text()="Male"]</msg>
+<var>${gender_data_locator}</var>
+<arg>${gender_data_locator}</arg>
+<arg>GENDER_HERE</arg>
+<arg>${data.Gender}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:13:04.245231" elapsed="0.000000"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:04.245231" level="INFO">Clicking element 'xpath://ul[@class="dropdownMenu"]//child::li[text()="Male"]'.</msg>
+<arg>${gender_data_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:04.245231" elapsed="1.189865"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:06.503866" level="INFO">${gender_fetched} = Male</msg>
+<var>${gender_fetched}</var>
+<arg>${gender_dynamic_locator}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:05.435096" elapsed="1.068770"/>
+</kw>
+<kw name="Evaluate The Data Similarity With Existing" owner="commons">
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${para1}</arg>
+<arg>${para2}</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-02T15:13:06.503866" elapsed="0.000000"/>
+</kw>
+<arg>${gender_fetched}</arg>
+<arg>${data.Gender}</arg>
+<status status="PASS" start="2026-02-02T15:13:06.503866" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${dob_selector_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:06.503866" elapsed="1.069147"/>
+</kw>
+<kw name="Random DOB Generator" owner="utils">
+<msg time="2026-02-02T15:13:07.573013" level="INFO">${mydob} = 02-08-1979</msg>
+<var>${mydob}</var>
+<status status="PASS" start="2026-02-02T15:13:07.573013" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>DOB=&gt;${mydob}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:13:07.573013" elapsed="0.000000"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:07.573013" level="INFO">Typing text '02-08-1979' into text field 'xpath://input[@class="floatingInput" and @type="date"]'.</msg>
+<arg>${dob_selector_locator}</arg>
+<arg>${mydob}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:07.573013" elapsed="1.703689"/>
+</kw>
+<kw name="Click The Button" owner="commons">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${button_path}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:09.276702" elapsed="1.053186"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:10.329888" level="INFO">Clicking button 'xpath://div[@class="footerWrapper"]//child::button[text()="CONTINUE"]'.</msg>
+<arg>${button_path}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:10.329888" elapsed="2.787744"/>
+</kw>
+<arg>${continue_button_locator}</arg>
+<status status="PASS" start="2026-02-02T15:13:09.276702" elapsed="3.841728"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-02T15:13:13.120285" level="INFO">${count} = 1</msg>
+<var>${count}</var>
+<arg>int(${count}) + 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.118430" elapsed="0.001855"/>
+</kw>
+<kw name="Set Test Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:13:13.122334" level="INFO">${count} = 1</msg>
+<arg>${count}</arg>
+<doc>Makes a variable available everywhere within the scope of the current test.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.120285" elapsed="0.002049"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>${count}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.122334" elapsed="0.000000"/>
+</kw>
+<arg>${TC_ID}</arg>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<status status="PASS" start="2026-02-02T15:12:56.171052" elapsed="16.951282"/>
+</kw>
+<kw name="Verify Traveller Data" owner="commons">
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:13:13.221313" level="INFO">${traveller_data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${traveller_data}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:13:13.127145" elapsed="0.094168"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:13:13.231096" level="INFO">${data} = {'TC_ID': 1, 'Country': 'United Arab Emirates', 'Departure_Date': datetime.datetime(2026, 4, 3, 0, 0), 'Return_Date': '25/05/2026', 'FMName': 'Ganesh Bhaskar', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${data}</var>
+<arg>${traveller_data}</arg>
+<status status="PASS" start="2026-02-02T15:13:13.229080" elapsed="0.002016"/>
+</kw>
+<kw name="Should Be True" owner="BuiltIn">
+<arg>${count} &gt; 0</arg>
+<arg>Traveller count must be greater than zero</arg>
+<doc>Fails if the given condition is not true.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.231096" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Traveller count =&gt; '${count}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.233112" elapsed="0.002144"/>
+</kw>
+<kw name="Traveller Details Checker" owner="utils">
+<msg time="2026-02-02T15:13:13.238383" level="INFO">${data} = {'fullname': 'Ganesh Bhaskar Telore', 'gender': 'M'}</msg>
+<var>${data}</var>
+<arg>${data.FMName}</arg>
+<arg>${data.LName}</arg>
+<arg>${data.Gender}</arg>
+<status status="PASS" start="2026-02-02T15:13:13.235256" elapsed="0.003127"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:13:13.238383" level="INFO">${traveller_name_locator} = xpath://span[text()="Ganesh Bhaskar Telore"]</msg>
+<var>${traveller_name_locator}</var>
+<arg>${traveller_name_locator}</arg>
+<arg>NAME_HERE</arg>
+<arg>${data}[fullname]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.238383" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${traveller_name_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:13.238383" elapsed="1.788689"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:13:15.029100" level="INFO">${traveller_gender_locator} = xpath://span[text()="(M)"]</msg>
+<var>${traveller_gender_locator}</var>
+<arg>${traveller_gender_locator}</arg>
+<arg>GENDER_HERE</arg>
+<arg>${data}[gender]</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:13:15.027072" elapsed="0.002028"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${traveller_gender_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:15.029100" elapsed="1.055787"/>
+</kw>
+<kw name="Charges Calculator" owner="utils">
+<msg time="2026-02-02T15:13:16.085876" level="INFO">${total_charges} = 7100</msg>
+<var>${total_charges}</var>
+<arg>${count}</arg>
+<arg>7100</arg>
+<status status="PASS" start="2026-02-02T15:13:16.085876" elapsed="0.000000"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Expected charges =&gt; '${total_charges}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:13:16.085876" elapsed="0.000000"/>
+</kw>
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:17.177979" level="INFO">${locator_charges} = ₹ 7,100</msg>
+<var>${locator_charges}</var>
+<arg>${traveller_charges_locator}</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:16.085876" elapsed="1.092103"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Raw UI charges =&gt; '${locator_charges}'</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.179478" elapsed="0.002018"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:13:17.183509" level="INFO">${locator_charges} =  7,100</msg>
+<var>${locator_charges}</var>
+<arg>${locator_charges}</arg>
+<arg>₹</arg>
+<arg>${EMPTY}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.181496" elapsed="0.002013"/>
+</kw>
+<kw name="Replace String" owner="String">
+<msg time="2026-02-02T15:13:17.183509" level="INFO">${locator_charges} =  7100</msg>
+<var>${locator_charges}</var>
+<arg>${locator_charges}</arg>
+<arg>,</arg>
+<arg>${EMPTY}</arg>
+<doc>Replaces ``search_for`` in the given ``string`` with ``replace_with``.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.183509" elapsed="0.000000"/>
+</kw>
+<kw name="Strip String" owner="String">
+<msg time="2026-02-02T15:13:17.183509" level="INFO">${locator_charges} = 7100</msg>
+<var>${locator_charges}</var>
+<arg>${locator_charges}</arg>
+<doc>Remove leading and/or trailing whitespaces from the given string.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.183509" elapsed="0.000000"/>
+</kw>
+<kw name="Should Not Be Empty" owner="BuiltIn">
+<msg time="2026-02-02T15:13:17.190973" level="INFO">Length is 4.</msg>
+<arg>${locator_charges}</arg>
+<arg>Charges text is empty on UI</arg>
+<doc>Verifies that the given item is not empty.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.183509" elapsed="0.007464"/>
+</kw>
+<kw name="Convert To Integer" owner="BuiltIn">
+<msg time="2026-02-02T15:13:17.190973" level="INFO">${locator_charges} = 7100</msg>
+<var>${locator_charges}</var>
+<arg>${locator_charges}</arg>
+<doc>Converts the given item to an integer number.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.190973" elapsed="0.000000"/>
+</kw>
+<kw name="Should Be Equal As Integers" owner="BuiltIn">
+<arg>${total_charges}</arg>
+<arg>${locator_charges}</arg>
+<doc>Fails if objects are unequal after converting them to integers.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.190973" elapsed="0.000000"/>
+</kw>
+<arg>${TC_ID}</arg>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<status status="PASS" start="2026-02-02T15:13:13.122334" elapsed="4.068639"/>
+</kw>
+<arg>TC_ID=1</arg>
+<status status="PASS" start="2026-02-02T15:12:48.087620" elapsed="29.107150"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-02T15:13:17.195287" elapsed="2.749475"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:12:43.434817" elapsed="36.509945"/>
+</test>
+<test id="s1-t2" name="Execute Visa Test Via DataDriver" line="20">
+<kw name="Launch The Browser" owner="commons" type="SETUP">
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:13:19.944762" level="INFO">${url} = https://www.makemytrip.com/</msg>
+<var>${url}</var>
+<arg>URL</arg>
+<status status="PASS" start="2026-02-02T15:13:19.944762" elapsed="0.000000"/>
+</kw>
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:13:19.944762" level="INFO">${browser} = Chrome</msg>
+<var>${browser}</var>
+<arg>BROWSER</arg>
+<status status="PASS" start="2026-02-02T15:13:19.944762" elapsed="0.000000"/>
+</kw>
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:19.944762" level="INFO">Opening browser 'Chrome' to base url 'https://www.makemytrip.com/'.</msg>
+<arg>${url}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-02T15:13:19.944762" elapsed="4.028977"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-02T15:13:23.973739" elapsed="0.589721"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:13:19.944762" elapsed="4.618698"/>
+</kw>
+<kw name="The Runner">
+<kw name="Close Login Pop Up Menu" owner="commons">
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:24.563460" elapsed="1.094104"/>
+</kw>
+<arg>Wait Until Element Is Visible</arg>
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:13:24.563460" elapsed="1.094104"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:25.661274" level="INFO">Clicking element 'xpath://span[@data-cy="closeModal"]'.</msg>
+<arg>${login_popup_close}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:25.660143" elapsed="1.393384"/>
+</kw>
+<arg>Click Element</arg>
+<arg>${login_popup_close}</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:13:25.657564" elapsed="1.395963"/>
+</kw>
+<kw name="Run Keyword And Ignore Error" owner="BuiltIn">
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:27.053527" elapsed="0.510081"/>
+</kw>
+<arg>Wait Until Element Is Not Visible</arg>
+<arg>${login_popup_close}</arg>
+<arg>timeout=5s</arg>
+<doc>Runs the given keyword with the given arguments and ignores possible error.</doc>
+<status status="PASS" start="2026-02-02T15:13:27.053527" elapsed="0.510081"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:13:24.563460" elapsed="3.000148"/>
+</kw>
+<kw name="Click Visa Menu" owner="commons">
+<kw name="Wait Until Element Is Not Visible" owner="SeleniumLibrary">
+<arg>${login_popup_close}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is not visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:27.563608" elapsed="0.527486"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${visa_nav_locator}</arg>
+<arg>timeout=10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:28.092503" elapsed="1.074549"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:29.167052" level="INFO">Clicking element 'xpath://li[@class="menu_Visa"]//child::span//child::a'.</msg>
+<arg>${visa_nav_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:29.167052" elapsed="5.082204"/>
+</kw>
+<kw name="Get Env Var" owner="env_loader">
+<msg time="2026-02-02T15:13:34.249256" level="INFO">${redirected_url} = https://visa.makemytrip.com/</msg>
+<var>${redirected_url}</var>
+<arg>REDIRECTED_URL</arg>
+<status status="PASS" start="2026-02-02T15:13:34.249256" elapsed="0.000000"/>
+</kw>
+<kw name="Location Should Contain" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:34.770978" level="INFO">Current location contains 'https://visa.makemytrip.com/'.</msg>
+<arg>${redirected_url}</arg>
+<doc>Verifies that the current URL contains ``expected``.</doc>
+<status status="PASS" start="2026-02-02T15:13:34.249256" elapsed="0.521722"/>
+</kw>
+<status status="PASS" start="2026-02-02T15:13:27.563608" elapsed="7.207370"/>
+</kw>
+<kw name="Inputting Country Details" owner="commons">
+<kw name="Fetch Testdata By Id II" owner="utils">
+<msg time="2026-02-02T15:13:34.820355" level="INFO">${country_td} = {'TC_ID': 2, 'Country': 'United Kingdom', 'Departure_Date': '24/03/2026', 'Return_Date': '20/4/2026', 'FMName': 'Prashant Kailas', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${country_td}</var>
+<arg>${file_path}</arg>
+<arg>${sheet}</arg>
+<arg>${TC_ID}</arg>
+<status status="PASS" start="2026-02-02T15:13:34.770978" elapsed="0.049377"/>
+</kw>
+<kw name="Create Dict With Dot Access" owner="utils">
+<msg time="2026-02-02T15:13:34.820355" level="INFO">${my_dict} = {'TC_ID': 2, 'Country': 'United Kingdom', 'Departure_Date': '24/03/2026', 'Return_Date': '20/4/2026', 'FMName': 'Prashant Kailas', 'LName': 'Telore', 'Gender': 'Male'}</msg>
+<var>${my_dict}</var>
+<arg>${country_td}</arg>
+<status status="PASS" start="2026-02-02T15:13:34.820355" elapsed="0.000000"/>
+</kw>
+<kw name="Set Variable" owner="BuiltIn">
+<msg time="2026-02-02T15:13:34.825573" level="INFO">${country} = United Kingdom</msg>
+<var>${country}</var>
+<arg>${my_dict.Country}</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="PASS" start="2026-02-02T15:13:34.820355" elapsed="0.005218"/>
+</kw>
+<kw name="Log" owner="BuiltIn">
+<msg time="2026-02-02T15:13:34.825573" level="INFO">Executing Test ID: 2</msg>
+<arg>Executing Test ID: ${TC_ID}</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2026-02-02T15:13:34.825573" elapsed="0.000000"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${popup_locator}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-02T15:13:34.825573" elapsed="1.040117"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:35.865690" level="INFO">Clicking element 'xpath://div[@data-cy="outsideModal"]'.</msg>
+<arg>${popup_locator}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-02T15:13:35.865690" elapsed="1.219365"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<msg time="2026-02-02T15:13:37.518098" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/64caa11d0aaa87832ab3c5db8d8c2d10/screenshot</msg>
+<errors>
+<msg time="2026-02-02T15:13:19.944762" level="WARN">Multiple tests with name 'Execute Visa Test Via DataDriver' executed in suite 'Automate Visa Task'.</msg>
+<msg time="2026-02-02T15:13:37.518098" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/64caa11d0aaa87832ab3c5db8d8c2d10/screenshot</msg>
+<msg time="2026-02-02T15:13:39.556695" level="ERROR">Execution stopped by user.</msg>
+</errors>
+</robot>
